@@ -1,0 +1,8 @@
+.footer{
+    display: flex;
+    align-items:last baseline;
+    width: 100%;
+    background-color:black;
+    padding: 10px 0;
+    margin: 10px;
+}
